@@ -4,6 +4,6 @@
 * More SQL queries support (UNION, select for update, insert on duplicate key, insert select)
 
 # Documentation
-[https://salt-php.org/](https://salt-php.org/) (in french)
+[https://salt-php.org](https://salt-php.org) (in french)
 
 
